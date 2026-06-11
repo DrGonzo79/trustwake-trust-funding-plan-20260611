@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trustwake — Trust Funding Completion Desk</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <div class="brand"><span class="mark">TW</span> Trustwake</div>
+      <div class="links">
+        <a href="docs/PRD.md">PRD</a>
+        <a href="docs/CEO_REVIEW.md">CEO Review</a>
+        <a href="docs/GTM.md">GTM</a>
+      </div>
+    </nav>
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">Post-signing execution for estate-planning firms</p>
+        <h1>Your trust is signed. Is it funded?</h1>
+        <p class="lead">Trustwake turns signed trust plans into asset-specific funding workflows, attorney-branded reminders, advisor handoffs, proof uploads, and a dashboard that catches dormant files before they become probate fights.</p>
+        <div class="cta-row">
+          <a class="button primary" href="#dashboard">View prototype</a>
+          <a class="button" href="research/notes.md">Research notes</a>
+        </div>
+      </div>
+      <div class="score-card">
+        <h2>IdeaBrowser signal</h2>
+        <div class="scores">
+          <div><strong>9</strong><span>Opportunity</span></div>
+          <div><strong>8</strong><span>Problem</span></div>
+          <div><strong>6</strong><span>Feasibility</span></div>
+          <div><strong>9</strong><span>Why now</span></div>
+        </div>
+        <p>Keyword: <b>Trust fund account</b> · 3.6K volume · +177% growth</p>
+        <p>Revenue potential: <b>$1M-$10M ARR</b> in a focused B2B niche.</p>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="problem">
+      <div class="section-title">
+        <p class="eyebrow">The hidden liability</p>
+        <h2>Estate plans fail in the handoff after signing.</h2>
+      </div>
+      <div class="cards three">
+        <article><h3>Vague instructions</h3><p>Clients leave with a checklist but no asset-by-asset owner, due date, proof requirement, or escalation path.</p></article>
+        <article><h3>Paralegal drag</h3><p>Follow-up lives in inboxes and spreadsheets, making stale files invisible until someone asks.</p></article>
+        <article><h3>Empty-trust risk</h3><p>If assets never move into the trust, families may still face probate and firms absorb reputational or liability risk.</p></article>
+      </div>
+    </section>
+
+    <section id="dashboard" class="product-shell">
+      <div class="dashboard-top">
+        <div>
+          <p class="eyebrow">Sample firm cockpit</p>
+          <h2>Funding completion dashboard</h2>
+        </div>
+        <button id="advanceWeek">Advance one week</button>
+      </div>
+      <div class="kpis">
+        <div><span id="completionRate">64%</span><small>funding completion</small></div>
+        <div><span id="staleFiles">11</span><small>stale files</small></div>
+        <div><span id="proofQueue">18</span><small>proofs to review</small></div>
+        <div><span id="paralegalHours">27h</span><small>paralegal time saved</small></div>
+      </div>
+      <div class="mockup-grid">
+        <div class="panel wide">
+          <div class="panel-head"><h3>Active trust files</h3><span>Risk-ranked</span></div>
+          <table>
+            <thead><tr><th>Client</th><th>Attorney</th><th>Assets</th><th>Status</th><th>Next action</th></tr></thead>
+            <tbody id="fileRows"></tbody>
+          </table>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h3>Asset workflow</h3><span>Marquez Trust</span></div>
+          <ol class="timeline">
+            <li class="done">Brokerage transfer form uploaded</li>
+            <li class="active">Deed recording packet sent to client</li>
+            <li>IRA beneficiary confirmation due Friday</li>
+            <li>Rental LLC assignment awaiting attorney review</li>
+          </ol>
+        </div>
+        <div class="panel visual">
+          <h3>Risk heatmap</h3>
+          <div class="heatmap" aria-label="Risk heatmap visual">
+            <span class="low"></span><span class="med"></span><span class="high"></span><span class="med"></span>
+            <span class="low"></span><span class="low"></span><span class="high"></span><span class="med"></span>
+            <span class="med"></span><span class="high"></span><span class="low"></span><span class="low"></span>
+          </div>
+          <p>Every square is a signed trust file. Red means no owner/action in 14+ days.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="workflow">
+      <div class="section-title">
+        <p class="eyebrow">Key workflow</p>
+        <h2>From signed document to funded trust.</h2>
+      </div>
+      <div class="steps">
+        <div><span>1</span><h3>Import file</h3><p>Upload trust plan and asset inventory; AI suggests tasks with source links.</p></div>
+        <div><span>2</span><h3>Approve plan</h3><p>Attorney/paralegal reviews task logic before anything reaches the client.</p></div>
+        <div><span>3</span><h3>Drive completion</h3><p>Clients and advisors receive exact instructions, reminders, and proof-upload links.</p></div>
+        <div><span>4</span><h3>Prove progress</h3><p>Dashboard shows completion, stale tasks, blocked assets, and audit history.</p></div>
+      </div>
+    </section>
+
+    <section class="pricing">
+      <div class="section-title">
+        <p class="eyebrow">Offer ladder</p>
+        <h2>Start manual, earn the right to automate.</h2>
+      </div>
+      <div class="cards three">
+        <article><p class="tag">Free</p><h3>Checklist Generator</h3><p>Lead magnet that creates a generic funding checklist and captures firm demand.</p></article>
+        <article class="featured"><p class="tag">$99 / 60 days</p><h3>Workflow Audit</h3><p>Trial access for one file or a live stale-file audit with recommended next actions.</p></article>
+        <article><p class="tag">$299-$599/mo</p><h3>Completion Desk SaaS</h3><p>Dashboard, reminders, proof collection, advisor handoffs, and risk analytics.</p></article>
+      </div>
+    </section>
+
+    <section class="docs">
+      <h2>Build-plan docs</h2>
+      <div class="doc-list">
+        <a href="docs/OFFICE_HOURS.md">Office Hours Diagnostic</a>
+        <a href="docs/CEO_REVIEW.md">CEO Review</a>
+        <a href="docs/PRD.md">PRD</a>
+        <a href="docs/ARCHITECTURE.md">Architecture</a>
+        <a href="docs/ROADMAP.md">Roadmap</a>
+        <a href="docs/GTM.md">GTM</a>
+        <a href="docs/RISKS.md">Risks</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Trustwake build plan. Public source summary only; no private email metadata or raw newsletter text.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
